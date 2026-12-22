@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.db
+.pytest_cache/
+evals/results/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
